@@ -8,7 +8,7 @@ Website ôn tập và thi thử chứng chỉ nghiệp vụ đấu thầu với 
 - **Thi thử 70 câu**: chọn ngẫu nhiên từ 430 câu, đủ 25 chuyên đề; đếm ngược 60 phút; điểm thang 100 (đúng/70 × 100); trên 50 điểm là *Thi đỗ*.
 - **Luyện toàn bộ 430 câu**: thứ tự ngẫu nhiên; đếm ngược 430 phút; thống kê đúng/sai/chưa làm.
 - Xác nhận trước khi nộp, tự động nộp khi hết giờ.
-- Xem lại câu sai, câu đúng, câu chưa làm, câu đã đánh dấu; kết quả theo từng chuyên đề.
+- Xem lại câu sai, câu đúng, câu chưa làm, câu đã đánh dấu.
 - Lưu bài đang làm dở trên trình duyệt (localStorage).
 
 ## Sử dụng

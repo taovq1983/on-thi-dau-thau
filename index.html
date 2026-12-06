@@ -301,7 +301,6 @@ function vResult(){
     :`<b class="serif" style="font-size:38px;color:var(--navy);line-height:1">${R.c}<span style="font-size:18px;color:var(--mute)">/${n}</span></b><span style="font-size:13px;color:var(--mute);margin-top:4px">câu đúng</span>`;
   const stats=(is70?[[fnum(Math.round(score*100)/100),'Điểm (thang 100)','var(--navy)']]:[]).concat([
     [`${R.c}/${n}`,'Câu đúng','var(--ok)'],[`${R.w}/${n}`,'Câu sai','var(--bad)'],[R.u,'Câu chưa làm','#4A5361'],[fmtDur(Math.min(dur,M.min*60000)),'Thời gian làm bài','var(--navy)']]);
-  const topics=Object.keys(R.per).map(Number).sort((a,b)=>a-b).map(t=>{const [c,tt]=R.per[t];return `<div class="trow"><div>${t}. ${esc(TOPICS[t-1])}</div><div class="m"><i style="width:${(c/tt*100).toFixed(0)}%"></i></div><div class="n">${c}/${tt}</div></div>`}).join('');
   return `<div class="wrap res" style="max-width:1000px">
 <section class="card rcard">
 <div class="ring"><svg width="180" height="180" viewBox="0 0 180 180" aria-hidden="true"><circle cx="90" cy="90" r="78" fill="none" stroke="#EEE9DF" stroke-width="14"/><circle cx="90" cy="90" r="78" fill="none" stroke="${is70?(pass?'#2E7A4A':'#B3473A'):'#16324F'}" stroke-width="14" stroke-linecap="round" stroke-dasharray="${(C*frac).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 90 90)"/></svg><div>${center}</div></div>
@@ -316,7 +315,6 @@ ${badge}
 <button type="button" class="btn out" data-a="go" data-v="mode">Làm đề mới</button>
 <button type="button" class="btn" data-a="go" data-v="start">Về trang đầu</button>
 </div>
-<section class="card sec"><h2>Kết quả theo chuyên đề</h2><p style="margin:0 0 12px;color:var(--mute);font-size:14px">Số câu đúng trên số câu của từng chuyên đề trong bài.</p>${topics}</section>
 <section class="sec" id="review">${vReview()}</section>
 </div>`;
 }
